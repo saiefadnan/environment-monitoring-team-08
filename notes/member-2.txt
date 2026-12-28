@@ -1,0 +1,1 @@
+Member-2: Changed sampling Interval to 5 seconds
