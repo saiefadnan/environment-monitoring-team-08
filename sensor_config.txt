@@ -1,6 +1,6 @@
 Project: Environmental Monitoring
 Sampling Interval: 10 seconds
-Data Transmission: WiFi
+Data Transmission: Ethernet
 Temperature Sensor: Enabled
 AQI Sensor: Disabled
 Display Mode: Local
