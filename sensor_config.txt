@@ -1,5 +1,5 @@
 Project: Environmental Monitoring
-Sampling Interval: 10 seconds
+Sampling Interval: 5 seconds
 Data Transmission: WiFi
 Temperature Sensor: Enabled
 AQI Sensor: Disabled
